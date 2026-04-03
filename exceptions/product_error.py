@@ -1,0 +1,3 @@
+
+class NotDelProductError(Exception):
+    pass
